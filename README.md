@@ -11,7 +11,7 @@
 - **Plantillas** (mesa, banco, biblioteca, escritorio, baúl, mesas redondas y torneadas…) o diseño desde cero.
 - **Plano 2D + visor 3D** sincronizados: Frente, Planta y Lateral, con reglas, guías, imanes y cotas.
 - **Formas:** rectángulo, círculo, arcos, bóveda, banda curva, torneado; **calar, fresar y dividir** piezas.
-- **Herrajes:** correderas, bisagras de taza (5 modelos, con aviso de colisión de puertas), ruedas y tiradores; armado rápido de cajones y puertas.
+- **Herrajes:** correderas, bisagras de taza (3 tipos: recta, semicurva y curva, con pivote dinámico de 0° a 110° y aviso de colisión de puertas), ruedas y tiradores; armado rápido de cajones y puertas.
 - **Mecanismos:** abrí puertas y cajones en 3D para probarlos antes de fabricar.
 - **Ensambles y control:** detecta uniones, piezas que se pisan, pandeo de estantes y peso estimado.
 - **Despiece, plan de corte en placas y lista de compras.**
